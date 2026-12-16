@@ -1,0 +1,316 @@
+.study-goals-page {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.study-goals-page .learning-page-heading {
+  margin-bottom: 2px;
+}
+.weekly-goal-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 28px 30px;
+  border: 1px solid #dce9df;
+  border-radius: 16px;
+  background: linear-gradient(115deg, #edf5ef 0%, #f8faf7 68%, #f2f6f1 100%);
+}
+.weekly-goal-copy {
+  max-width: 520px;
+}
+.weekly-goal-copy .section-kicker,
+.goal-next-step-copy .section-kicker {
+  display: block;
+  margin-bottom: 8px;
+}
+.weekly-goal-copy h2 {
+  margin: 0;
+  color: #243a30;
+  font:
+    700 clamp(24px, 3.2vw, 34px)/1.18 Manrope,
+    sans-serif;
+  letter-spacing: -1.2px;
+}
+.weekly-goal-copy > p,
+.goal-next-step-copy p {
+  color: #728077;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 9px 0 0;
+}
+.weekly-goal-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 19px;
+}
+.weekly-goal-option {
+  min-height: 35px;
+  padding: 0 12px;
+  border: 1px solid #dce5dd;
+  border-radius: 8px;
+  background: #fff;
+  color: #68766d;
+  font-size: 11px;
+  font-weight: 700;
+  transition:
+    background 0.16s,
+    color 0.16s,
+    border-color 0.16s;
+}
+.weekly-goal-option:hover {
+  border-color: #a9c7b5;
+  color: #165c42;
+}
+.weekly-goal-option.is-selected {
+  border-color: #176e50;
+  background: #176e50;
+  color: #fff;
+}
+.weekly-goal-meter {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 9px;
+  color: #718078;
+  font-size: 10px;
+  font-weight: 700;
+}
+.weekly-goal-ring {
+  --goal-progress: 0%;
+  display: grid;
+  place-items: center;
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  background: conic-gradient(#287a59 var(--goal-progress), #dce8de 0);
+}
+.weekly-goal-ring > div {
+  width: 106px;
+  height: 106px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 2px;
+  border-radius: 50%;
+  background: #f5f8f4;
+}
+.weekly-goal-ring strong {
+  color: #263a30;
+  font:
+    700 30px/1 Manrope,
+    sans-serif;
+  letter-spacing: -1px;
+}
+.weekly-goal-ring strong span {
+  color: #9aa59d;
+  font-size: 16px;
+}
+.weekly-goal-ring small {
+  color: #8b978f;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+.weekly-rhythm-panel {
+  padding: 21px 23px 18px;
+  border: 1px solid #e5ebe5;
+  border-radius: 14px;
+  background: #fff;
+}
+.weekly-rhythm-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+.weekly-rhythm-heading .section-kicker {
+  display: block;
+  margin-bottom: 5px;
+}
+.weekly-rhythm-heading h2 {
+  margin: 0;
+  color: #293b32;
+  font:
+    700 18px/1.3 Manrope,
+    sans-serif;
+  letter-spacing: -0.5px;
+}
+.weekly-rhythm-total {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #9a7332;
+  font-size: 11px;
+  font-weight: 700;
+}
+.weekly-days-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 10px;
+}
+.weekly-day {
+  min-height: 124px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  gap: 7px;
+  border: 1px solid #edf0ec;
+  border-radius: 11px;
+  background: #fafbf9;
+  color: #909a93;
+}
+.weekly-day > span {
+  font-size: 10px;
+  font-weight: 700;
+}
+.weekly-day > strong {
+  color: #4c5a51;
+  font:
+    700 20px/1.1 Manrope,
+    sans-serif;
+}
+.weekly-day > i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #e1e7e1;
+}
+.weekly-day > small {
+  min-height: 13px;
+  font-size: 9px;
+}
+.weekly-day-active {
+  border-color: #d6e6d9;
+  background: #f0f6ef;
+  color: #37724f;
+}
+.weekly-day-active > strong {
+  color: #235b40;
+}
+.weekly-day-active > i {
+  background: #32815c;
+  box-shadow: 0 0 0 3px #dcebdd;
+}
+.weekly-day-today {
+  outline: 2px solid #e4b86f;
+  outline-offset: 2px;
+}
+.weekly-goal-progress-track {
+  height: 7px;
+  overflow: hidden;
+  margin-top: 18px;
+  border-radius: 99px;
+  background: #edf1ed;
+}
+.weekly-goal-progress-track span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: #287a59;
+  transition: width 0.35s ease;
+}
+.goal-next-step {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 17px 19px;
+  border: 1px solid #e8e9df;
+  border-radius: 13px;
+  background: #fbfaf5;
+}
+.goal-next-step-icon {
+  flex: none;
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: #f1ead6;
+  color: #987338;
+}
+.goal-next-step-copy {
+  flex: 1;
+  min-width: 0;
+}
+.goal-next-step-copy .section-kicker {
+  margin-bottom: 4px;
+}
+.goal-next-step-copy h2 {
+  margin: 0;
+  color: #293b32;
+  font:
+    700 15px/1.35 Manrope,
+    sans-serif;
+  letter-spacing: -0.3px;
+}
+.goal-next-step-copy p {
+  margin-top: 4px;
+  font-size: 11px;
+}
+.goal-next-step > .button {
+  flex: none;
+  min-height: 39px;
+  font-size: 11px;
+}
+@media (max-width: 650px) {
+  .weekly-goal-hero {
+    align-items: flex-start;
+    padding: 22px 18px;
+  }
+  .weekly-goal-ring {
+    width: 100px;
+    height: 100px;
+  }
+  .weekly-goal-ring > div {
+    width: 82px;
+    height: 82px;
+  }
+  .weekly-goal-ring strong {
+    font-size: 24px;
+  }
+  .weekly-day {
+    min-height: 104px;
+  }
+  .weekly-days-grid {
+    gap: 6px;
+  }
+  .goal-next-step {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+  .goal-next-step-copy {
+    flex-basis: calc(100% - 54px);
+  }
+  .goal-next-step > .button {
+    margin-left: 52px;
+  }
+}
+@media (max-width: 430px) {
+  .weekly-goal-hero {
+    flex-direction: column;
+  }
+  .weekly-goal-meter {
+    align-self: center;
+  }
+  .weekly-days-grid {
+    gap: 4px;
+  }
+  .weekly-day {
+    min-height: 90px;
+    gap: 5px;
+    border-radius: 8px;
+  }
+  .weekly-day > span,
+  .weekly-day > small {
+    font-size: 8px;
+  }
+  .weekly-day > strong {
+    font-size: 16px;
+  }
+}
